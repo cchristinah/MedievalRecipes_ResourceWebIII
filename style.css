@@ -1,0 +1,301 @@
+/* HEADER */
+.header-title {
+  background-color: #c62828;
+  color: #dcd7ca;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Header: Sources, Gallery, About */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #dcd7ca;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #dcd7ca;
+}
+
+/* landing page */
+.landing{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.5)), url("images/TheTemperate.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh; /*viewport height*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.title{
+    text-align: center;
+    font-family: "amador", sans-serif;
+    font-weight: 400;
+    color:#dcd7ca;
+    letter-spacing:-0.25rem;
+}
+
+
+h1{
+    text-align: center;
+    font-family:'amador', sans-serif;
+    font-weight: lighter;
+    font-size: 8rem;
+    color:#1b1a1a;
+}
+
+h2{
+    text-align: center;
+    font-family:'amador', sans-serif;
+    font-weight: lighter;
+    font-size: 5rem;
+    color:#1b1a1a;
+}
+
+h3{
+    text-align: center;
+    font-family:serif;
+    font-weight: lighter;
+    font-size: 2rem;
+    color:rgb(27, 26, 26);
+}
+
+/* intro title + caption + picture container */
+.introduction-content, .recipe-header{
+  display: flex;
+  align-items: center;
+  gap: 2em;
+}
+
+.introduction-text, .recipe-header{
+  flex: 1;
+  margin-left: 2em;
+  text-align: left;
+}
+
+.introduction-caption{
+  margin-top: -2em;
+  margin-bottom: 2em;
+  margin-right: 2em;
+}
+
+/* image container */
+.introduction-picture{
+  flex: 1;
+}
+
+/* image content */
+.introduction-picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.featured {
+    background-color: #c2a04c;
+}
+
+.gallery{
+    background-color: #dcd7ca;
+}
+
+.section {
+  padding: 2em 2em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* responds to amount of space + articles and screen size */
+  gap: 2rem;
+}
+
+.grid-small {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  padding-left: 4em;
+  padding-right: 4em;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.card:hover img {
+    transform: scale(1.02);
+}
+
+.card figure {
+    position: relative;
+    margin:0;
+    overflow: hidden;
+}
+
+/* dark overay when hovering */
+.card figure::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.featured .grid .card figcaption{
+    font-size: 3em;
+
+}
+.card figcaption {
+    position: absolute;
+    text-align: center;
+    color: white;
+    font-family: 'amador', sans-serif;
+    top: 50%;
+    left: 50%;
+    margin-top: 0.5em;
+    opacity: 0;
+    transform: translate(-50%, -50%); /* centers the caption */
+    transition: opacity 0.2s ease;
+    font-size: 2em;
+}
+
+.card:hover figure::after {
+    opacity: 1;
+}
+
+.card:hover figcaption {
+    opacity: 1;
+}
+
+.card-link {
+  display: block;
+  text-decoration: none;
+}
+
+.card-link:hover figure::after {
+    opacity: 1;
+}
+
+.card-link:hover figcaption {
+    opacity: 1;
+}
+
+.card-link:hover img {
+    transform: scale(1.02);
+}
+
+
+
+footer{
+  background-color: #c62828;
+  color: #dcd7ca;
+  text-align: left;
+  padding: 1em 2em;
+}
+
+.recipe-card {
+    display: flex;
+    align-items: stretch;  
+}
+
+.recipe-image {
+    width: 30%;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.recipe-image img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;          
+}
+
+.recipe-content{
+    width: 50%;
+    padding: 2em;
+}
+
+/* Recipe title */
+.recipe-content h1 {
+    font-size: 5em;
+    color: #c62828;      
+    margin-bottom: 0.5em;
+    text-align: left;
+}
+
+/* Recipe origins */
+.source {
+    font-size: 1.3em;
+    color: #1b1a1a;
+    margin-bottom: 0.5em;
+}
+
+/* Recipe original text */
+.original-text {
+    font-size: 1em;
+    line-height: 1.5;
+    color: #1b1a1a;
+    margin-bottom: 2em;
+}
+
+.recipe-subtitle{
+    font-size: 3em;
+    color: #c91919;
+    margin-bottom: 0.5em;
+    text-align: left;
+}
+.recipe-callout{
+    font-size: 1.5em;
+    color: #1b1a1a;
+    margin-bottom: 0.5em;
+    text-align: left;
+}
+
+.recipe-steps {
+    font-size: 1em;
+    color: #1b1a1a;
+    line-height: 1.5;
+    margin-bottom: 2em;
+}
+
+.recipe-details {
+  display: flex;
+  gap: 2em;
+}
+
+.ingredients {
+  flex: 1;
+}
+
+.instructions {
+    flex: 1;
+}
+
+ul{
+    list-style-type: none;
+}
+
+a:link, a:visited, a:hover, a:active{
+    text-decoration: none;
+    color: #dcd7ca;
+}
